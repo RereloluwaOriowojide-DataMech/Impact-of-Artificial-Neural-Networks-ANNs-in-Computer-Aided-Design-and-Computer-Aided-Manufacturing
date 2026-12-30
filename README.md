@@ -1,0 +1,2 @@
+# Impact-of-Artificial-Neural-Networks-ANNs-in-Computer-Aided-Design-and-Computer-Aided-Manufacturing
+A scholarly exposition on the impact of ANN on CAD and CAM through a  systematic review of literature. Applications examined were: generative design, topology optimization, feature recognition, design for manufacturability in CAD, and intelligent toolpath generation, cutting parameter selection, chatter prediction, and predictive maintenance in CAM
